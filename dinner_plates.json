@@ -1,0 +1,221 @@
+{
+ "textures": {
+  "t0": "deaddinner:item/dinner_plates",
+  "particle": "deaddinner:item/dinner_plates"
+ },
+ "elements": [
+  {
+   "from": [
+    1.0,
+    0.0,
+    5.0
+   ],
+   "to": [
+    7.0,
+    1.0,
+    11.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      4.5,
+      13.5,
+      5.0
+     ],
+     "texture": "#t0"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      5.0,
+      13.5,
+      5.5
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      5.5,
+      13.5,
+      6.0
+     ],
+     "texture": "#t0"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      6.0,
+      13.5,
+      6.5
+     ],
+     "texture": "#t0"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      0.0,
+      3.0,
+      3.0
+     ],
+     "texture": "#t0"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      3.0,
+      3.0,
+      6.0
+     ],
+     "texture": "#t0"
+    }
+   }
+  },
+  {
+   "from": [
+    9.0,
+    0.0,
+    5.0
+   ],
+   "to": [
+    15.0,
+    1.0,
+    11.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      6.5,
+      13.5,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      7.0,
+      13.5,
+      7.5
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      7.5,
+      13.5,
+      8.0
+     ],
+     "texture": "#t0"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      13.5,
+      8.5
+     ],
+     "texture": "#t0"
+    },
+    "up": {
+     "uv": [
+      3.0,
+      0.0,
+      6.0,
+      3.0
+     ],
+     "texture": "#t0"
+    },
+    "down": {
+     "uv": [
+      3.0,
+      3.0,
+      6.0,
+      6.0
+     ],
+     "texture": "#t0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    -0.0,
+    6.495,
+    3.75
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -45,
+    0
+   ],
+   "translation": [
+    0,
+    4,
+    2
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}

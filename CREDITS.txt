@@ -1,0 +1,129 @@
+Day of the Dead Christmas Dinner
+by @9greenworks
+
+13 models included:
+
+  christmas-tree-season-2-contest.bbmodel
+    Christmas Tree (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  day-of-the-dead-table-season-2-contest.bbmodel
+    Day Of The Dead Table (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  mr-skeleton-season-2-contest.bbmodel
+    Mr. Skeleton (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  mrs-skeleton-season-2-contest.bbmodel
+    Mrs. Skeleton (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  day-of-the-dead-chair-season-2-contest.bbmodel
+    Day Of The Dead Chair (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  christmas-presents-season-2-contest.bbmodel
+    Christmas Presents (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  flower-vase-season-2-contest.bbmodel
+    Flower Vase (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  chihcken-leg-season-2-contest.bbmodel
+    Chicken Leg (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  cup-of-chocolate.bbmodel
+    Cup Of Chocolate
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  bowl-of-guacamole-season-2-contest.bbmodel
+    Bowl of Guacamole (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  taco-season-2-contest.bbmodel
+    Taco (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  dinner-plates-season-2-contest.bbmodel
+    Dinner Plates (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  maraca.bbmodel
+    Maraca (Season 2 Contest)
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+Downloaded from Blockbench Workshop.
+
+----
+
+Dark Fantasy Set
+by @yair
+
+9 models included:
+
+  dreadbolt-crossbow.bbmodel
+    Dreadbolt Crossbow
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  nightfall-bow.bbmodel
+    Nightfall Bow
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  voidpiercer-spear.bbmodel
+    Voidpiercer Spear
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  gravebell-mace.bbmodel
+    Gravebell Mace
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  withering-hoe.bbmodel
+    Withering Hoe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  cryptspade.bbmodel
+    Cryptspade
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  gravedigger-pickaxe.bbmodel
+    Gravedigger Pickaxe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  grimhew-axe.bbmodel
+    Grimhew Axe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  duskfang-sword.bbmodel
+    Duskfang Sword
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+Downloaded from Blockbench Workshop.
+
+----
+
+Coffres (big-chest, big-dark-chest, wooden-chest) : licence non précisée dans les fichiers fournis.

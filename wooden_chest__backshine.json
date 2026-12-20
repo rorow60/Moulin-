@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "t0": "deaddinner:item/wooden_chest_0",
+  "t1": "deaddinner:item/wooden_chest_1",
+  "particle": "deaddinner:item/wooden_chest_0"
+ },
+ "elements": [
+  {
+   "from": [
+    -8.0,
+    -7.5,
+    10.0
+   ],
+   "to": [
+    24.0,
+    24.5,
+    10.0
+   ],
+   "name": "plane",
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#t0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "t0": "deaddinner:item/big_dark_chest_0",
+  "t1": "deaddinner:item/big_dark_chest_1",
+  "particle": "deaddinner:item/big_dark_chest_0"
+ },
+ "elements": [
+  {
+   "from": [
+    -3.0,
+    -2.5,
+    8.0
+   ],
+   "to": [
+    19.0,
+    19.5,
+    8.0
+   ],
+   "name": "plane",
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#t1"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#t1"
+    }
+   }
+  }
+ ]
+}
